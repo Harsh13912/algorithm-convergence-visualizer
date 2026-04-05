@@ -139,7 +139,7 @@ function App() {
         <footer className="mt-16 text-center">
           <div className="inline-flex flex-col items-center gap-3">
             <a 
-              href="https://github.com" 
+              href="https://github.com/Harsh13912/algorithm-convergence-visualizer" 
               target="_blank" 
               rel="noopener noreferrer"
               className="flex items-center gap-2 text-white/90 hover:text-white transition-colors font-semibold"
